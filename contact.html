@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liên hệ - Minh Khang | Web & SEO Specialist</title>
+    <meta name="description" content="Liên hệ với tôi để được tư vấn miễn phí về thiết kế website và SEO.">
+    
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        .contact-section {
+            padding: 5rem 6%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            margin-top: 3rem;
+        }
+        @media (max-width: 768px) {
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        .contact-info-card {
+            background: var(--cream);
+            padding: 3rem;
+            border-radius: 30px;
+            box-shadow: var(--shadow-sm);
+        }
+        .contact-info-card h3 {
+            font-size: 2rem;
+            font-family: 'Playfair Display', serif;
+            color: var(--burgundy);
+            margin-bottom: 2rem;
+        }
+        .contact-detail {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+        .contact-icon {
+            width: 60px;
+            height: 60px;
+            background: var(--burgundy);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+        }
+        .contact-text h4 {
+            font-size: 1.2rem;
+            margin-bottom: 0.3rem;
+        }
+        .contact-text p {
+            color: #65554f;
+        }
+        .contact-form-card {
+            background: white;
+            padding: 3rem;
+            border-radius: 30px;
+            box-shadow: var(--shadow-lg);
+            border: 1px solid rgba(128, 0, 32, 0.1);
+        }
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 1rem 1.5rem;
+            border: 2px solid #e0d6d0;
+            border-radius: 50px;
+            font-family: 'Inter', sans-serif;
+            background: var(--cream);
+            transition: var(--transition);
+        }
+        .form-group textarea {
+            border-radius: 30px;
+            resize: vertical;
+            min-height: 150px;
+        }
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: var(--burgundy);
+        }
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+        }
+        @media (max-width: 480px) {
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+        }
+        .submit-btn {
+            background: var(--burgundy);
+            color: white;
+            padding: 1rem 3rem;
+            border: none;
+            border-radius: 50px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            width: 100%;
+            font-size: 1.1rem;
+        }
+        .submit-btn:hover {
+            background: var(--burgundy-dark);
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-md);
+        }
+        .map-container {
+            margin-top: 4rem;
+            border-radius: 30px;
+            overflow: hidden;
+            box-shadow: var(--shadow-lg);
+            height: 400px;
+        }
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+        .business-hours {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+        .hours-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 0.5rem 0;
+            border-bottom: 1px dashed #e0d6d0;
+        }
+    </style>
+</head>
+<body>
+    <!-- CURSOR -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+    
+    <!-- BACK TO TOP -->
+    <div class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+    
+    <!-- NAVBAR -->
+    <nav class="navbar" id="navbar">
+        <div class="logo">MK.</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Trang chủ</a></li>
+            <li><a href="about.html">Giới thiệu</a></li>
+            <li><a href="services.html">Dịch vụ</a></li>
+            <li><a href="portfolio.html">Dự án</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html" class="active">Liên hệ</a></li>
+        </ul>
+        <a href="contact.html" class="nav-btn">Tư vấn</a>
+    </nav>
+    
+    <!-- PAGE HERO -->
+    <section class="page-hero">
+        <h1>Liên hệ</h1>
+        <p>Tôi luôn sẵn sàng lắng nghe và tư vấn cho bạn</p>
+    </section>
+    
+    <!-- CONTACT SECTION -->
+    <section class="contact-section">
+        <div class="contact-grid">
+            <!-- Thông tin liên hệ -->
+            <div class="contact-info-card" data-aos="fade-right">
+                <h3>Thông tin liên hệ</h3>
+                
+                <div class="contact-detail">
+                    <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+                    <div class="contact-text">
+                        <h4>Điện thoại / Zalo</h4>
+                        <p>0989 123 456</p>
+                        <p>(Hỗ trợ 24/7)</p>
+                    </div>
+                </div>
+                
+                <div class="contact-detail">
+                    <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                    <div class="contact-text">
+                        <h4>Email</h4>
+                        <p>hello@minhkhang.dev</p>
+                        <p>minhkhang@webseo.com</p>
+                    </div>
+                </div>
+                
+                <div class="contact-detail">
+                    <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                    <div class="contact-text">
+                        <h4>Địa chỉ</h4>
+                        <p>123 Nguyễn Văn Linh, Quận Hải Châu</p>
+                        <p>Đà Nẵng, Việt Nam</p>
+                    </div>
+                </div>
+                
+                <div class="social-links" style="margin-top: 2rem;">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-github"></i></a>
+                </div>
+                
+                <!-- Giờ làm việc -->
+                <h3 style="margin: 3rem 0 1.5rem;">Giờ làm việc</h3>
+                <div class="business-hours">
+                    <div class="hours-item">
+                        <span>Thứ 2 - Thứ 6</span>
+                        <span>8:00 - 18:00</span>
+                    </div>
+                    <div class="hours-item">
+                        <span>Thứ 7</span>
+                        <span>8:00 - 12:00</span>
+                    </div>
+                    <div class="hours-item">
+                        <span>Chủ nhật</span>
+                        <span>Nghỉ</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Form liên hệ -->
+            <div class="contact-form-card" data-aos="fade-left">
+                <h3 style="font-size: 2rem; font-family: 'Playfair Display', serif; color: var(--burgundy); margin-bottom: 2rem;">Gửi yêu cầu tư vấn</h3>
+                
+                <form id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <input type="text" placeholder="Họ tên *" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Email *" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <input type="tel" placeholder="Số điện thoại">
+                        </div>
+                        <div class="form-group">
+                            <select>
+                                <option>Chọn dịch vụ quan tâm</option>
+                                <option>Thiết kế web</option>
+                                <option>SEO tổng thể</option>
+                                <option>Web bán hàng</option>
+                                <option>Tư vấn chiến lược</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <input type="text" placeholder="Tên công ty / dự án">
+                    </div>
+                    
+                    <div class="form-group">
+                        <textarea placeholder="Nội dung yêu cầu *" required></textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label style="display: flex; align-items: center; gap: 0.5rem; color: #65554f;">
+                            <input type="checkbox"> Tôi đồng ý với chính sách bảo mật
+                        </label>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">Gửi yêu cầu tư vấn</button>
+                </form>
+            </div>
+        </div>
+        
+        <!-- Bản đồ -->
+        <div class="map-container" data-aos="zoom-in">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3833.813567021105!2d108.21832471466036!3d16.075343988621316!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x314218351c3f67d1%3A0x860b978d1b66c6c3!2zMjMgTmd1eeG7hW4gVsSDbiBMaW5oLCBWxKluaCBOZ3V5w6puLCBOZ8O0IEjDoG5oIFPGoW4sIMSQw6AgTuG6tW5nLCBWaeG7h3QgTmFt!5e0!3m2!1svi!2s!4v1635123456789!5m2!1svi!2s" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+    </section>
+    
+    <!-- FAQ NGẮN -->
+    <section class="faq" style="padding: 3rem 6%; background: var(--cream);">
+        <h2 class="section-title" data-aos="fade-up">Câu hỏi thường gặp</h2>
+        <div style="max-width: 800px; margin: 3rem auto 0;">
+            <div class="faq-item" style="margin-bottom: 1rem;">
+                <div class="faq-question" style="cursor: pointer;" onclick="this.parentElement.classList.toggle('active')">
+                    Tôi sẽ nhận được gì sau khi gửi yêu cầu?
+                    <i class="fas fa-plus"></i>
+                </div>
+                <div class="faq-answer" style="display: none; padding-top: 1rem;">Tôi sẽ liên hệ lại trong vòng 24h để tư vấn chi tiết về dự án của bạn.</div>
+            </div>
+            <div class="faq-item" style="margin-bottom: 1rem;">
+                <div class="faq-question" style="cursor: pointer;" onclick="this.parentElement.classList.toggle('active')">
+                    Tôi có cần trả phí tư vấn không?
+                    <i class="fas fa-plus"></i>
+                </div>
+                <div class="faq-answer" style="display: none; padding-top: 1rem;">Tư vấn ban đầu hoàn toàn miễn phí. Tôi chỉ báo giá khi đã hiểu rõ nhu cầu của bạn.</div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- CTA -->
+    <section class="cta">
+        <h2>Bạn đã sẵn sàng?</h2>
+        <p>Hãy bắt đầu dự án của bạn ngay hôm nay.</p>
+        <a href="#" class="btn-burgundy" onclick="document.querySelector('#contactForm').scrollIntoView({behavior: 'smooth'}); return false;">Gửi yêu cầu ngay</a>
+    </section>
+    
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>MK.</h4>
+                <p style="color: #c7b2aa; margin-top: 1rem;">Web & SEO Specialist <br>Đà Nẵng - Việt Nam</p>
+            </div>
+            <div class="footer-col">
+                <h4>Dịch vụ</h4>
+                <ul>
+                    <li><a href="services.html">Thiết kế web</a></li>
+                    <li><a href="services.html">SEO tổng thể</a></li>
+                    <li><a href="services.html">Web bán hàng</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Liên hệ</h4>
+                <ul>
+                    <li><i class="fas fa-phone"></i> 0989 123 456</li>
+                    <li><i class="fas fa-envelope"></i> hello@minhkhang.dev</li>
+                    <li><i class="fas fa-map-marker-alt"></i> Đà Nẵng</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Theo dõi</h4>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="copyright">© 2026 Minh Khang. All rights reserved.</div>
+        </div>
+    </footer>
+    
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/main.js"></script>
+    
+    <script>
+        // FAQ toggle
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', function() {
+                const item = this.parentElement;
+                const answer = this.nextElementSibling;
+                const icon = this.querySelector('i');
+                
+                item.classList.toggle('active');
+                
+                if (item.classList.contains('active')) {
+                    answer.style.display = 'block';
+                    icon.className = 'fas fa-minus';
+                } else {
+                    answer.style.display = 'none';
+                    icon.className = 'fas fa-plus';
+                }
+            });
+        });
+        
+        // Form submit
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Cảm ơn bạn! Tôi sẽ liên hệ lại trong thời gian sớm nhất.');
+            this.reset();
+        });
+    </script>
+</body>
+</html>

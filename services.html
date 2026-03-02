@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dịch vụ - Minh Khang | Thiết kế web, SEO</title>
+    <meta name="description" content="Dịch vụ thiết kế web chuẩn SEO, SEO tổng thể, web bán hàng chuyên nghiệp.">
+    
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        .service-detail {
+            padding: 5rem 6%;
+        }
+        .service-detail-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+            margin-bottom: 5rem;
+        }
+        .service-detail-grid.reverse {
+            direction: rtl;
+        }
+        .service-detail-grid.reverse .service-text {
+            direction: ltr;
+        }
+        @media (max-width: 768px) {
+            .service-detail-grid,
+            .service-detail-grid.reverse {
+                grid-template-columns: 1fr;
+                direction: ltr;
+            }
+        }
+        .service-img {
+            width: 100%;
+            border-radius: 30px;
+            box-shadow: var(--shadow-lg);
+        }
+        .service-features {
+            list-style: none;
+            margin: 2rem 0;
+        }
+        .service-features li {
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+        .service-features i {
+            color: var(--burgundy);
+            font-size: 1.3rem;
+        }
+    </style>
+</head>
+<body>
+    <!-- CURSOR -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+    
+    <!-- BACK TO TOP -->
+    <div class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+    
+    <!-- NAVBAR -->
+    <nav class="navbar" id="navbar">
+        <div class="logo">MK.</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Trang chủ</a></li>
+            <li><a href="about.html">Giới thiệu</a></li>
+            <li><a href="services.html">Dịch vụ</a></li>
+            <li><a href="portfolio.html">Dự án</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Liên hệ</a></li>
+        </ul>
+        <a href="contact.html" class="nav-btn">Tư vấn</a>
+    </nav>
+    
+    <!-- PAGE HERO -->
+    <section class="page-hero">
+        <h1>Dịch vụ của tôi</h1>
+        <p>Giải pháp toàn diện cho sự hiện diện số của bạn</p>
+    </section>
+    
+    <!-- SERVICE 1 -->
+    <section class="service-detail">
+        <div class="service-detail-grid" data-aos="fade-right">
+            <div class="service-text">
+                <div class="service-icon" style="margin: 0 0 2rem 0;">
+                    <i class="fas fa-laptop-code" style="font-size: 3rem;"></i>
+                </div>
+                <h2 style="font-size: 2.5rem; color: var(--burgundy);">Thiết kế web chuẩn SEO</h2>
+                <p style="font-size: 1.1rem; line-height: 1.8; margin: 1.5rem 0;">Website của bạn sẽ được tôi thiết kế từ ý tưởng đến hoàn thiện, tối ưu cho cả người dùng và công cụ tìm kiếm.</p>
+                
+                <ul class="service-features">
+                    <li><i class="fas fa-check-circle"></i> Giao diện độc quyền, không dùng template</li>
+                    <li><i class="fas fa-check-circle"></i> Tối ưu tốc độ, chuẩn Core Web Vitals</li>
+                    <li><i class="fas fa-check-circle"></i> Cấu trúc chuẩn SEO kỹ thuật</li>
+                    <li><i class="fas fa-check-circle"></i> Responsive trên mọi thiết bị</li>
+                    <li><i class="fas fa-check-circle"></i> Bảo hành 6 tháng, hỗ trợ trọn đời</li>
+                </ul>
+                
+                <a href="contact.html" class="btn-burgundy">Nhận tư vấn</a>
+            </div>
+            <div>
+                <img src="https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80" alt="Web Design" class="service-img">
+            </div>
+        </div>
+    </section>
+    
+    <!-- SERVICE 2 -->
+    <section class="service-detail" style="background: var(--cream);">
+        <div class="service-detail-grid reverse" data-aos="fade-left">
+            <div class="service-text">
+                <div class="service-icon" style="margin: 0 0 2rem 0;">
+                    <i class="fas fa-chart-line" style="font-size: 3rem;"></i>
+                </div>
+                <h2 style="font-size: 2.5rem; color: var(--burgundy);">SEO tổng thể</h2>
+                <p style="font-size: 1.1rem; line-height: 1.8; margin: 1.5rem 0;">Đưa website lên top Google với chiến lược bài bản, bền vững.</p>
+                
+                <ul class="service-features">
+                    <li><i class="fas fa-check-circle"></i> Nghiên cứu từ khóa chuyên sâu</li>
+                    <li><i class="fas fa-check-circle"></i> Tối ưu On-page, Off-page</li>
+                    <li><i class="fas fa-check-circle"></i> Content chuẩn EEAT</li>
+                    <li><i class="fas fa-check-circle"></i> Xây dựng backlink chất lượng</li>
+                    <li><i class="fas fa-check-circle"></i> Báo cáo định kỳ hàng tháng</li>
+                </ul>
+                
+                <a href="contact.html" class="btn-burgundy">Nhận tư vấn</a>
+            </div>
+            <div>
+                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80" alt="SEO" class="service-img">
+            </div>
+        </div>
+    </section>
+    
+    <!-- SERVICE 3 -->
+    <section class="service-detail">
+        <div class="service-detail-grid" data-aos="fade-right">
+            <div class="service-text">
+                <div class="service-icon" style="margin: 0 0 2rem 0;">
+                    <i class="fas fa-shopping-cart" style="font-size: 3rem;"></i>
+                </div>
+                <h2 style="font-size: 2.5rem; color: var(--burgundy);">Web bán hàng</h2>
+                <p style="font-size: 1.1rem; line-height: 1.8; margin: 1.5rem 0;">Giải pháp thương mại điện tử mạnh mẽ, tối ưu tỷ lệ chuyển đổi.</p>
+                
+                <ul class="service-features">
+                    <li><i class="fas fa-check-circle"></i> Quản lý sản phẩm, đơn hàng</li>
+                    <li><i class="fas fa-check-circle"></i> Tích hợp thanh toán online</li>
+                    <li><i class="fas fa-check-circle"></i> Tối ưu tỷ lệ chốt đơn</li>
+                    <li><i class="fas fa-check-circle"></i> Tính năng giỏ hàng, mã giảm giá</li>
+                    <li><i class="fas fa-check-circle"></i> Báo cáo doanh thu</li>
+                </ul>
+                
+                <a href="contact.html" class="btn-burgundy">Nhận tư vấn</a>
+            </div>
+            <div>
+                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80" alt="Ecommerce" class="service-img">
+            </div>
+        </div>
+    </section>
+    
+    <!-- CTA -->
+    <section class="cta">
+        <h2>Bạn cần tư vấn?</h2>
+        <p style="max-width: 600px; margin: 0 auto;">Tôi sẽ giúp bạn chọn giải pháp phù hợp nhất với ngân sách và mục tiêu.</p>
+        <a href="contact.html" class="btn-burgundy">Liên hệ ngay</a>
+    </section>
+    
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>MK.</h4>
+                <p style="color: #c7b2aa; margin-top: 1rem;">Web & SEO Specialist <br>Đà Nẵng - Việt Nam</p>
+            </div>
+            <div class="footer-col">
+                <h4>Dịch vụ</h4>
+                <ul>
+                    <li><a href="services.html">Thiết kế web</a></li>
+                    <li><a href="services.html">SEO tổng thể</a></li>
+                    <li><a href="services.html">Web bán hàng</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Liên hệ</h4>
+                <ul>
+                    <li><i class="fas fa-phone"></i> 0989 123 456</li>
+                    <li><i class="fas fa-envelope"></i> hello@minhkhang.dev</li>
+                    <li><i class="fas fa-map-marker-alt"></i> Đà Nẵng</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Theo dõi</h4>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="copyright">© 2026 Minh Khang. All rights reserved.</div>
+        </div>
+    </footer>
+    
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giới thiệu - Minh Khang | Web & SEO Specialist</title>
+    <meta name="description" content="Tìm hiểu về hành trình 8 năm kinh nghiệm của tôi trong lĩnh vực thiết kế web và SEO.">
+    
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        .about-content {
+            padding: 5rem 6%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+        @media (max-width: 768px) {
+            .about-grid { grid-template-columns: 1fr; }
+        }
+        .about-img {
+            width: 100%;
+            border-radius: 30px;
+            box-shadow: var(--shadow-lg);
+        }
+        .timeline-item {
+            display: flex;
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+        .timeline-year {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--burgundy);
+            min-width: 100px;
+        }
+    </style>
+</head>
+<body>
+    <!-- CURSOR -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+    
+    <!-- BACK TO TOP -->
+    <div class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+    
+    <!-- NAVBAR -->
+    <nav class="navbar" id="navbar">
+        <div class="logo">MK.</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Trang chủ</a></li>
+            <li><a href="about.html">Giới thiệu</a></li>
+            <li><a href="services.html">Dịch vụ</a></li>
+            <li><a href="portfolio.html">Dự án</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Liên hệ</a></li>
+        </ul>
+        <a href="contact.html" class="nav-btn">Tư vấn</a>
+    </nav>
+    
+    <!-- PAGE HERO -->
+    <section class="page-hero">
+        <h1>Về tôi</h1>
+        <p>Hành trình 8 năm và những giá trị tôi mang lại</p>
+    </section>
+    
+    <!-- ABOUT CONTENT -->
+    <section class="about-content">
+        <div class="about-grid">
+            <div data-aos="fade-right">
+                <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80" alt="Minh Khang" class="about-img">
+            </div>
+            <div data-aos="fade-left">
+                <h2 style="font-size: 2.5rem; color: var(--burgundy);">Minh Khang</h2>
+                <p style="font-size: 1.2rem; margin: 1rem 0 2rem;">Web Developer & SEO Specialist</p>
+                <p style="line-height: 1.8; margin-bottom: 1.5rem;">Tôi bắt đầu với niềm đam mê code từ năm 2018. Sau 8 năm làm việc với hơn 150 dự án, tôi nhận ra rằng một website đẹp thôi là chưa đủ – nó cần phải hoạt động như một cỗ máy bán hàng và thu hút khách hàng từ Google.</p>
+                <p style="line-height: 1.8;">Phong cách của tôi là sự kết hợp giữa màu đỏ đô sang trọng và nền trắng tinh tế, tạo nên dấu ấn riêng nhưng vẫn chuyên nghiệp. Tôi không bán template – tôi bán giải pháp phù hợp với bạn.</p>
+            </div>
+        </div>
+        
+        <!-- TIMELINE -->
+        <div style="margin-top: 5rem;">
+            <h2 style="font-size: 2rem; color: var(--burgundy); margin-bottom: 3rem; text-align: center;">Hành trình phát triển</h2>
+            <div style="max-width: 800px; margin: 0 auto;">
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-year">2018</div>
+                    <div>
+                        <h3>Bắt đầu sự nghiệp</h3>
+                        <p>Khởi đầu với vị trí Front-end Developer tại công ty ABC</p>
+                    </div>
+                </div>
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-year">2020</div>
+                    <div>
+                        <h3>Chuyên sâu SEO</h3>
+                        <p>Bắt đầu nghiên cứu và áp dụng SEO cho các dự án web</p>
+                    </div>
+                </div>
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-year">2022</div>
+                    <div>
+                        <h3>Thành lập thương hiệu cá nhân</h3>
+                        <p>Bắt đầu nhận dự án freelance với tên thương hiệu MK.</p>
+                    </div>
+                </div>
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-year">2024</div>
+                    <div>
+                        <h3>150+ dự án</h3>
+                        <p>Cán mốc 150 dự án với tỷ lệ hài lòng 97%</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>MK.</h4>
+                <p style="color: #c7b2aa; margin-top: 1rem;">Web & SEO Specialist <br>Đà Nẵng - Việt Nam</p>
+            </div>
+            <div class="footer-col">
+                <h4>Dịch vụ</h4>
+                <ul>
+                    <li><a href="services.html">Thiết kế web</a></li>
+                    <li><a href="services.html">SEO tổng thể</a></li>
+                    <li><a href="services.html">Web bán hàng</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Liên hệ</h4>
+                <ul>
+                    <li><i class="fas fa-phone"></i> 0989 123 456</li>
+                    <li><i class="fas fa-envelope"></i> hello@minhkhang.dev</li>
+                    <li><i class="fas fa-map-marker-alt"></i> Đà Nẵng</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Theo dõi</h4>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="copyright">© 2026 Minh Khang. All rights reserved.</div>
+        </div>
+    </footer>
+    
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

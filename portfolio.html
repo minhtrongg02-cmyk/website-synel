@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dự án - Minh Khang | Portfolio</title>
+    <meta name="description" content="Các dự án website tiêu biểu tôi đã thực hiện cho khách hàng trong nhiều lĩnh vực.">
+    
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        .portfolio-filter {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin: 3rem 0;
+            flex-wrap: wrap;
+        }
+        .filter-btn {
+            padding: 0.7rem 2rem;
+            border: 2px solid var(--burgundy);
+            background: transparent;
+            color: var(--burgundy);
+            border-radius: 50px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        .filter-btn.active,
+        .filter-btn:hover {
+            background: var(--burgundy);
+            color: white;
+        }
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 2rem;
+            max-width: 1300px;
+            margin: 0 auto 3rem;
+            padding: 0 6%;
+        }
+        .portfolio-item {
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: var(--shadow-sm);
+            transition: var(--transition);
+            cursor: pointer;
+        }
+        .portfolio-item:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-lg);
+        }
+        .portfolio-img {
+            height: 250px;
+            background-size: cover;
+            background-position: center;
+        }
+        .portfolio-info {
+            padding: 1.5rem;
+            background: white;
+        }
+        .portfolio-category {
+            color: var(--burgundy);
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+    </style>
+</head>
+<body>
+    <!-- CURSOR -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+    
+    <!-- BACK TO TOP -->
+    <div class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+    
+    <!-- NAVBAR -->
+    <nav class="navbar" id="navbar">
+        <div class="logo">MK.</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Trang chủ</a></li>
+            <li><a href="about.html">Giới thiệu</a></li>
+            <li><a href="services.html">Dịch vụ</a></li>
+            <li><a href="portfolio.html">Dự án</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Liên hệ</a></li>
+        </ul>
+        <a href="contact.html" class="nav-btn">Tư vấn</a>
+    </nav>
+    
+    <!-- PAGE HERO -->
+    <section class="page-hero">
+        <h1>Dự án tiêu biểu</h1>
+        <p>Hơn 150 dự án đã thực hiện - Mỗi dự án là một câu chuyện</p>
+    </section>
+    
+    <!-- FILTER BUTTONS -->
+    <div class="portfolio-filter">
+        <button class="filter-btn active" data-filter="all">Tất cả</button>
+        <button class="filter-btn" data-filter="web">Thiết kế web</button>
+        <button class="filter-btn" data-filter="seo">SEO</button>
+        <button class="filter-btn" data-filter="ecom">Bán hàng</button>
+    </div>
+    
+    <!-- PORTFOLIO GRID -->
+    <div class="portfolio-grid" id="portfolio-grid">
+        <!-- Item 1 -->
+        <div class="portfolio-item" data-category="web" data-aos="fade-up">
+            <div class="portfolio-img" style="background-image: url('https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80')"></div>
+            <div class="portfolio-info">
+                <div class="portfolio-category">Thiết kế web</div>
+                <h3>Nhung Đà Lạt - Homestay</h3>
+                <p>Website đặt phòng với giao diện ấm cúng, tối ưu trải nghiệm người dùng.</p>
+            </div>
+        </div>
+        
+        <!-- Item 2 -->
+        <div class="portfolio-item" data-category="web" data-aos="fade-up" data-aos-delay="50">
+            <div class="portfolio-img" style="background-image: url('https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80')"></div>
+            <div class="portfolio-info">
+                <div class="portfolio-category">Thiết kế web</div>
+                <h3>Gỗ Phúc Lộc</h3>
+                <p>Website giới thiệu nội thất gỗ tự nhiên cao cấp.</p>
+            </div>
+        </div>
+        
+        <!-- Item 3 -->
+        <div class="portfolio-item" data-category="ecom" data-aos="fade-up" data-aos-delay="100">
+            <div class="portfolio-img" style="background-image: url('https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80')"></div>
+            <div class="portfolio-info">
+                <div class="portfolio-category">Web bán hàng</div>
+                <h3>Thời trang Eva</h3>
+                <p>Website bán thời trang với giỏ hàng, thanh toán online.</p>
+            </div>
+        </div>
+        
+        <!-- Item 4 -->
+        <div class="portfolio-item" data-category="seo" data-aos="fade-up">
+            <div class="portfolio-img" style="background-image: url('https://images.unsplash.com/photo-1432888498266-38ffec3eaf0a?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80')"></div>
+            <div class="portfolio-info">
+                <div class="portfolio-category">SEO</div>
+                <h3>Luật An Phát</h3>
+                <p>Đưa website lên top 3 Google cho từ khóa "luật sư đà nẵng".</p>
+            </div>
+        </div>
+        
+        <!-- Item 5 -->
+        <div class="portfolio-item" data-category="web" data-aos="fade-up" data-aos-delay="50">
+            <div class="portfolio-img" style="background-image: url('https://images.unsplash.com/photo-1517694712202-14dd9538aa97?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80')"></div>
+            <div class="portfolio-info">
+                <div class="portfolio-category">Thiết kế web</div>
+                <h3>Trung tâm Anh ngữ Sunny</h3>
+                <p>Website giới thiệu khóa học, tích hợp đăng ký online.</p>
+            </div>
+        </div>
+        
+        <!-- Item 6 -->
+        <div class="portfolio-item" data-category="seo" data-aos="fade-up" data-aos-delay="100">
+            <div class="portfolio-img" style="background-image: url('https://images.unsplash.com/photo-1557804506-669a67965ba0?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80')"></div>
+            <div class="portfolio-info">
+                <div class="portfolio-category">SEO</div>
+                <h3>Bất động sản Phát Đạt</h3>
+                <p>Tối ưu SEO địa phương, tăng 200% lượng truy cập.</p>
+            </div>
+        </div>
+    </div>
+    
+    <!-- CTA -->
+    <section class="cta">
+        <h2>Bạn muốn có dự án tương tự?</h2>
+        <p>Hãy để tôi giúp bạn hiện thực hóa ý tưởng.</p>
+        <a href="contact.html" class="btn-burgundy">Liên hệ ngay</a>
+    </section>
+    
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>MK.</h4>
+                <p style="color: #c7b2aa; margin-top: 1rem;">Web & SEO Specialist <br>Đà Nẵng - Việt Nam</p>
+            </div>
+            <div class="footer-col">
+                <h4>Dịch vụ</h4>
+                <ul>
+                    <li><a href="services.html">Thiết kế web</a></li>
+                    <li><a href="services.html">SEO tổng thể</a></li>
+                    <li><a href="services.html">Web bán hàng</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Liên hệ</h4>
+                <ul>
+                    <li><i class="fas fa-phone"></i> 0989 123 456</li>
+                    <li><i class="fas fa-envelope"></i> hello@minhkhang.dev</li>
+                    <li><i class="fas fa-map-marker-alt"></i> Đà Nẵng</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Theo dõi</h4>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="copyright">© 2026 Minh Khang. All rights reserved.</div>
+        </div>
+    </footer>
+    
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        // Portfolio filter
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        const portfolioItems = document.querySelectorAll('.portfolio-item');
+        
+        filterButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                // Active button
+                filterButtons.forEach(btn => btn.classList.remove('active'));
+                button.classList.add('active');
+                
+                // Filter items
+                const filter = button.dataset.filter;
+                portfolioItems.forEach(item => {
+                    if (filter === 'all' || item.dataset.category === filter) {
+                        item.style.display = 'block';
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

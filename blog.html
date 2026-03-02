@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - Minh Khang | Kiến thức Web & SEO</title>
+    <meta name="description" content="Chia sẻ kiến thức về thiết kế web, SEO, marketing online và các xu hướng mới nhất.">
+    
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Markdown library -->
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    
+    <style>
+        .blog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 2.5rem;
+            max-width: 1300px;
+            margin: 5rem auto;
+            padding: 0 6%;
+        }
+        .blog-card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: var(--shadow-sm);
+            transition: var(--transition);
+            border: 1px solid rgba(128, 0, 32, 0.1);
+        }
+        .blog-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-lg);
+            border-color: var(--burgundy);
+        }
+        .blog-img {
+            height: 220px;
+            background-size: cover;
+            background-position: center;
+            transition: transform 0.8s;
+        }
+        .blog-card:hover .blog-img {
+            transform: scale(1.05);
+        }
+        .blog-content {
+            padding: 2rem;
+        }
+        .blog-meta {
+            display: flex;
+            gap: 1rem;
+            color: #8f7a72;
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+        }
+        .blog-meta i {
+            color: var(--burgundy);
+            margin-right: 0.3rem;
+        }
+        .blog-content h3 {
+            font-size: 1.4rem;
+            margin-bottom: 1rem;
+            line-height: 1.4;
+            color: #2c2c2c;
+        }
+        .blog-content p {
+            color: #65554f;
+            margin-bottom: 1.5rem;
+        }
+        .blog-link {
+            color: var(--burgundy);
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .blog-link i {
+            transition: transform 0.3s;
+        }
+        .blog-link:hover i {
+            transform: translateX(5px);
+        }
+        .pagination {
+            display: flex;
+            justify-content: center;
+            gap: 0.5rem;
+            margin: 3rem 0 5rem;
+        }
+        .page-link {
+            width: 45px;
+            height: 45px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 2px solid var(--burgundy);
+            color: var(--burgundy);
+            text-decoration: none;
+            border-radius: 50%;
+            font-weight: 600;
+            transition: var(--transition);
+        }
+        .page-link:hover,
+        .page-link.active {
+            background: var(--burgundy);
+            color: white;
+        }
+        .sidebar {
+            max-width: 1300px;
+            margin: 0 auto 5rem;
+            padding: 0 6%;
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 3rem;
+        }
+        @media (max-width: 768px) {
+            .sidebar {
+                grid-template-columns: 1fr;
+            }
+        }
+        .popular-posts {
+            background: var(--cream);
+            padding: 2rem;
+            border-radius: 20px;
+        }
+        .popular-item {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+            align-items: center;
+        }
+        .popular-img {
+            width: 80px;
+            height: 80px;
+            border-radius: 10px;
+            background-size: cover;
+            background-position: center;
+        }
+        .popular-title {
+            font-weight: 600;
+            margin-bottom: 0.3rem;
+        }
+        .popular-date {
+            font-size: 0.85rem;
+            color: #8f7a72;
+        }
+        .categories {
+            list-style: none;
+            margin-top: 1rem;
+        }
+        .categories li {
+            margin-bottom: 0.8rem;
+            border-bottom: 1px solid #e0d6d0;
+            padding-bottom: 0.8rem;
+        }
+        .categories a {
+            color: #65554f;
+            text-decoration: none;
+            display: flex;
+            justify-content: space-between;
+        }
+        .categories a:hover {
+            color: var(--burgundy);
+        }
+    </style>
+</head>
+<body>
+    <!-- CURSOR -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+    
+    <!-- BACK TO TOP -->
+    <div class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+    
+    <!-- NAVBAR -->
+    <nav class="navbar" id="navbar">
+        <div class="logo">MK.</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Trang chủ</a></li>
+            <li><a href="about.html">Giới thiệu</a></li>
+            <li><a href="services.html">Dịch vụ</a></li>
+            <li><a href="portfolio.html">Dự án</a></li>
+            <li><a href="blog.html" class="active">Blog</a></li>
+            <li><a href="contact.html">Liên hệ</a></li>
+        </ul>
+        <a href="contact.html" class="nav-btn">Tư vấn</a>
+    </nav>
+    
+    <!-- PAGE HERO -->
+    <section class="page-hero">
+        <h1>Blog kiến thức</h1>
+        <p>Chia sẻ về SEO, thiết kế web và marketing online</p>
+        <div class="blog-grid" id="blog-grid"></div>
+
+<script>
+    // Hiển thị danh sách bài viết từ posts.js
+    const blogGrid = document.getElementById('blog-grid');
+    blogPosts.forEach((post, index) => {
+        const html = `
+            <div class="blog-card" data-aos="fade-up" data-aos-delay="${index * 50}">
+                <div class="blog-img" style="background-image: url('${post.image}')"></div>
+                <div class="blog-content">
+                    <div class="blog-meta"><i class="far fa-calendar"></i> ${post.date}</div>
+                    <h3>${post.title}</h3>
+                    <a href="post.html?slug=${post.slug}" class="blog-link">Đọc tiếp <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        `;
+        blogGrid.innerHTML += html;
+    });
+</script>
+    </section>
+    
+    <!-- BLOG GRID -->
+    <div class="blog-grid">
+        <!-- Bài 1 -->
+        <div class="blog-card" data-aos="fade-up">
+            <div class="blog-img" style="background-image: url('https://images.unsplash.com/photo-1432888498266-38ffec3eaf0a?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80')"></div>
+            <div class="blog-content">
+                <div class="blog-meta"><i class="far fa-calendar"></i> 15/03/2026 <span style="margin-left: 1rem;"><i class="far fa-eye"></i> 1.2k lượt xem</span></div>
+                <h3>10 tiêu chí đánh giá website chuẩn SEO</h3>
+                <p>Bạn có biết website của mình đã đủ chuẩn SEO chưa? Cùng tìm hiểu 10 tiêu chí quan trọng nhất từ chuyên gia.</p>
+                <a href="#" class="blog-link">Đọc tiếp <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+        
+        <!-- Bài 2 -->
+        <div class="blog-card" data-aos="fade-up" data-aos-delay="50">
+            <div class="blog-img" style="background-image: url('https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80')"></div>
+            <div class="blog-content">
+                <div class="blog-meta"><i class="far fa-calendar"></i> 08/03/2026 <span style="margin-left: 1rem;"><i class="far fa-eye"></i> 2.5k lượt xem</span></div>
+                <h3>Xu hướng thiết kế web 2026</h3>
+                <p>Dark mode, micro-interactions, và hiệu ứng 3D – đâu là xu hướng phù hợp với thương hiệu của bạn?</p>
+                <a href="#" class="blog-link">Đọc tiếp <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+        
+        <!-- Bài 3 -->
+        <div class="blog-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="blog-img" style="background-image: url('https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80')"></div>
+            <div class="blog-content">
+                <div class="blog-meta"><i class="far fa-calendar"></i> 01/03/2026 <span style="margin-left: 1rem;"><i class="far fa-eye"></i> 3.1k lượt xem</span></div>
+                <h3>Cách nghiên cứu từ khóa hiệu quả cho người mới</h3>
+                <p>Bí quyết tìm ra những từ khóa vàng giúp bạn vượt mặt đối thủ trên Google.</p>
+                <a href="#" class="blog-link">Đọc tiếp <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+        
+        <!-- Bài 4 -->
+        <div class="blog-card" data-aos="fade-up">
+            <div class="blog-img" style="background-image: url('https://images.unsplash.com/photo-1519389950473-47ba0277781c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80')"></div>
+            <div class="blog-content">
+                <div class="blog-meta"><i class="far fa-calendar"></i> 20/02/2026 <span style="margin-left: 1rem;"><i class="far fa-eye"></i> 1.8k lượt xem</span></div>
+                <h3>Tối ưu tốc độ website với 5 cách đơn giản</h3>
+                <p>Website chậm làm mất khách hàng. Áp dụng ngay 5 cách này để cải thiện tốc độ tải trang.</p>
+                <a href="#" class="blog-link">Đọc tiếp <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+        
+        <!-- Bài 5 -->
+        <div class="blog-card" data-aos="fade-up" data-aos-delay="50">
+            <div class="blog-img" style="background-image: url('https://images.unsplash.com/photo-1557804506-669a67965ba0?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80')"></div>
+            <div class="blog-content">
+                <div class="blog-meta"><i class="far fa-calendar"></i> 12/02/2026 <span style="margin-left: 1rem;"><i class="far fa-eye"></i> 2.2k lượt xem</span></div>
+                <h3>SEO địa phương: Bí quyết cho doanh nghiệp nhỏ</h3>
+                <p>Làm sao để khách hàng gần bạn tìm thấy bạn trên Google? Hướng dẫn chi tiết SEO địa phương.</p>
+                <a href="#" class="blog-link">Đọc tiếp <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+        
+        <!-- Bài 6 -->
+        <div class="blog-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="blog-img" style="background-image: url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80')"></div>
+            <div class="blog-content">
+                <div class="blog-meta"><i class="far fa-calendar"></i> 05/02/2026 <span style="margin-left: 1rem;"><i class="far fa-eye"></i> 1.5k lượt xem</span></div>
+                <h3>Mobile-first index: Google ưu tiên website thân thiện mobile</h3>
+                <p>Tìm hiểu cách Google đánh giá website trên di động và cách tối ưu cho Mobile-first index.</p>
+                <a href="#" class="blog-link">Đọc tiếp <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </div>
+    
+    <!-- PAGINATION -->
+    <div class="pagination">
+        <a href="#" class="page-link active">1</a>
+        <a href="#" class="page-link">2</a>
+        <a href="#" class="page-link">3</a>
+        <a href="#" class="page-link">...</a>
+        <a href="#" class="page-link">8</a>
+    </div>
+    
+    <!-- SIDEBAR: BÀI VIẾT PHỔ BIẾN & DANH MỤC -->
+    <div class="sidebar">
+        <div class="popular-posts" data-aos="fade-right">
+            <h3 style="font-size: 1.8rem; color: var(--burgundy); margin-bottom: 2rem;">Bài viết phổ biến</h3>
+            
+            <div class="popular-item">
+                <div class="popular-img" style="background-image: url('https://images.unsplash.com/photo-1432888498266-38ffec3eaf0a?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80')"></div>
+                <div>
+                    <div class="popular-title">10 tiêu chí đánh giá website chuẩn SEO</div>
+                    <div class="popular-date"><i class="far fa-eye"></i> 3.2k lượt xem</div>
+                </div>
+            </div>
+            
+            <div class="popular-item">
+                <div class="popular-img" style="background-image: url('https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80')"></div>
+                <div>
+                    <div class="popular-title">Xu hướng thiết kế web 2026</div>
+                    <div class="popular-date"><i class="far fa-eye"></i> 2.8k lượt xem</div>
+                </div>
+            </div>
+            
+            <div class="popular-item">
+                <div class="popular-img" style="background-image: url('https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80')"></div>
+                <div>
+                    <div class="popular-title">Cách nghiên cứu từ khóa hiệu quả</div>
+                    <div class="popular-date"><i class="far fa-eye"></i> 2.5k lượt xem</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="popular-posts" data-aos="fade-left">
+            <h3 style="font-size: 1.8rem; color: var(--burgundy); margin-bottom: 2rem;">Danh mục</h3>
+            <ul class="categories">
+                <li><a href="#">Thiết kế web <span>12 bài</span></a></li>
+                <li><a href="#">SEO <span>15 bài</span></a></li>
+                <li><a href="#">Marketing <span>8 bài</span></a></li>
+                <li><a href="#">Kinh nghiệm <span>10 bài</span></a></li>
+                <li><a href="#">Xu hướng <span>6 bài</span></a></li>
+            </ul>
+            
+            <h3 style="font-size: 1.8rem; color: var(--burgundy); margin: 2rem 0 1rem;">Tags</h3>
+            <div style="display: flex; flex-wrap: wrap; gap: 0.5rem;">
+                <span class="tag">SEO</span>
+                <span class="tag">Thiết kế web</span>
+                <span class="tag">Google</span>
+                <span class="tag">Tốc độ</span>
+                <span class="tag">Mobile</span>
+                <span class="tag">Từ khóa</span>
+            </div>
+        </div>
+    </div>
+    
+    <!-- NEWSLETTER -->
+    <section class="newsletter" style="background: var(--cream-dark); padding: 4rem 6%; text-align: center;">
+        <h3 style="font-size: 2rem; font-family: 'Playfair Display', serif; color: var(--burgundy); margin-bottom: 1rem;">Đăng ký nhận bản tin</h3>
+        <p style="max-width: 600px; margin: 0 auto 2rem;">Nhận bài viết mới nhất về SEO và thiết kế web mỗi tuần.</p>
+        <div style="display: flex; max-width: 500px; margin: 0 auto; gap: 1rem; flex-wrap: wrap;">
+            <input type="email" placeholder="Email của bạn" style="flex: 1; padding: 1rem 1.5rem; border: 2px solid var(--burgundy); border-radius: 50px; min-width: 250px;">
+            <button style="background: var(--burgundy); color: white; border: none; border-radius: 50px; padding: 1rem 2rem; font-weight: 600; cursor: pointer;">Đăng ký</button>
+        </div>
+    </section>
+    
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>MK.</h4>
+                <p style="color: #c7b2aa; margin-top: 1rem;">Web & SEO Specialist <br>Đà Nẵng - Việt Nam</p>
+            </div>
+            <div class="footer-col">
+                <h4>Dịch vụ</h4>
+                <ul>
+                    <li><a href="services.html">Thiết kế web</a></li>
+                    <li><a href="services.html">SEO tổng thể</a></li>
+                    <li><a href="services.html">Web bán hàng</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Liên hệ</h4>
+                <ul>
+                    <li><i class="fas fa-phone"></i> 0989 123 456</li>
+                    <li><i class="fas fa-envelope"></i> hello@minhkhang.dev</li>
+                    <li><i class="fas fa-map-marker-alt"></i> Đà Nẵng</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Theo dõi</h4>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="copyright">© 2026 Minh Khang. All rights reserved.</div>
+        </div>
+    </footer>
+    
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
